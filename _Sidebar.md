@@ -10,6 +10,9 @@
     * Modes de jeu
       * IA vs IA
       * IA + Joueur
+  * **Intelligence Artificielle**
+    * Langage de Script
+    * [[Langage Graphique]]
   * **API**
     * ...
   * **Divers**
