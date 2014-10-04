@@ -1,0 +1,7 @@
+Une page qui donne quelques pointeurs vers des sites/documents intéressant pour diverses tehnologies.
+
+
+# Github 
+
+* Un tutoriel intéractif très bien fait : [tutoriel intéractif](http://pcottle.github.io/learnGitBranching/)
+* Une référence visuelle pour git : [github](http://marklodato.github.io/visual-git-guide/index-fr.html)
