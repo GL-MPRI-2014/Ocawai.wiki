@@ -25,4 +25,16 @@ Stocke dans `filename` le *gist* du match, c'est-à-dire les informations qui r�
 
 # Client graphique
 
-...
+Je présente ici une suite de menu que l'on pourrait envisager.
+
+* **Menu Principal**
+  * Partie Rapide
+    * Rejoindre une partie sur le réseau
+    * Créer une partie
+      * Ajout éventuel d'IAs
+      * Définition du nombre de joueurs humains
+      * Choix des paramètres pour la génération de carte
+  * Tournoi
+  * IA Factory
+    * Edition Graphique (modèle des gambits)
+    * Edition Avancée ? (Ou juste import externe)
