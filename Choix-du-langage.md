@@ -10,6 +10,7 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 ### Avantages
 * Efficacité : le code est produit et compilé plus rapidement que du Scala, c'est moins une usine à gaz
 * On peut utiliser la SFML qui permet du code assez simple : [exemple](http://ocaml-sfml.forge.ocamlcore.org/first.ml.html)
+* Sans doute plus facile à maîtriser — dans les grandes lignes — que Scala.
 
 ### Désavantages
 * Moins facile de produire du code pour Android (?)
