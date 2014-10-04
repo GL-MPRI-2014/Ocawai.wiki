@@ -2,6 +2,7 @@ Welcome to the GL_MPRI_2014 wiki!
 
 # Table des Matières
 
+  * **[[Interactions]]
   * **Règles du jeu**
     * [[Principe Général|General]]
       * Item1
