@@ -10,11 +10,11 @@ Le but de cette page est de résumé dans un premier temps les avantages et les 
 
 ## Scala
 ### Avantages
-* Le langage est multi-paradigme, en particulier il a des traits POO et des traits fonctionnels
-* Le langage propose des fonctionnalités *uniques* qui peuvent être exploitées pour ce projet : Les objets companions, les extracteurs, les clôtures, les annotations.
+* Le langage est *multi-paradigme*, en particulier il a des traits POO et des traits fonctionnels
+* Le langage propose des fonctionnalités *uniques* qui peuvent être exploitées pour ce projet : Les *objets companions*, les *extracteurs*, les *clôtures*, les *annotations*.
 * Une librairie standard énorme qui contient celle de Java dont la documentation est très claire
 * Un écosystème complet
-* Propose des fonctionnalités pour le parsing assez poussées pour lire des fichiers de configurations (qui peuvent être au format XML ou autre)
+* Propose des fonctionnalités pour le *parsing* assez poussées pour lire des fichiers de configurations (qui peuvent être au format *XML* ou autre)
 * Il existe une extension d'**Eclipse** pour développer avec Scala et qui évite des heures de configurations avec **Emacs** ou **Vim**
 
 
