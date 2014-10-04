@@ -11,4 +11,6 @@ Welcome to the GL_MPRI_2014 wiki!
       * IA + Joueur
   * **API**
     * ...
-  * **[[Choix du langage | Choix du langage]]**
+  * **Divers
+    * [[Choix du langage | Choix du langage]]
+    * [[Ressources | Ressources ]]
