@@ -20,10 +20,13 @@ Le but de cette page est de résumé dans un premier temps les avantages et les 
 
 ### Désavantages
 * Un peu verbeux
-* Les outils autour de Scala sont propre au langage
+* Les outils autour de **Scala** sont propre au langage
 * Assez peu de ressources en ligne
 * Compilation un peu lente
 
 
  
 # Préférences des personnes
+|Scala | Ocaml |
+| ----- | -----|
+| François | |
