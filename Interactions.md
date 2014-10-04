@@ -8,7 +8,7 @@ Je propose de distinguer deux versions du client (en ignorant pour le moment le 
 L'objectif de ce client est d'être accessible depuis la console, de cette manière on peut faciliter l'utilisation du jeu par des programmes auxiliaires qui voudraient faire du *machine learning* par exemple.
 
 Voici un exemple d'utilisation du client :
-`$ intelwars --deathmatch ia1.iwi ia2.iwi ...`
+```$ intelwars --deathmatch ia1.iwi ia2.iwi ...```
 Ceci ayant pour effet de lancer un combat à mort entre les différentes `ia*.iwi`.
 
 On peut imaginer également les options suivantes :
