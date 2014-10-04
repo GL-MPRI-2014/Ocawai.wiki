@@ -1,5 +1,8 @@
 # [[Table des Matières|home]]
 
+  * **[[Interactions]]**
+    * [[Client Terminal|Interactions#client-terminal]]
+    * [[Client Graphique|Interactions#client-graphique]]
   * **Règles du jeu**
     * [[Principe Général|General]]
       * Item1
