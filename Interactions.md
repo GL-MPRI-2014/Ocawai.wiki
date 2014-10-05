@@ -35,7 +35,7 @@ Je présente ici une suite de menu que l'on pourrait envisager.
       * Définition du nombre de joueurs humains
       * Choix des paramètres pour la génération de carte
   * Mode Scénarisé ?
-  * Mode Pédagogique (apprends à coder !) ?
+  * Mode Pédagogique (apprend à coder en t'amusant !) ?
   * Tournoi
   * IA Factory
     * Edition Graphique (modèle des gambits)
