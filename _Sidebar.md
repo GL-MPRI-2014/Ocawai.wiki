@@ -13,7 +13,7 @@
   * **API**
     * ...
   * **Intelligence Artificielle**
-    * Langage de Script
+    * [[Langage de Script]]
     * [[Langage Graphique]]
   * **Divers**
     * [[Choix du langage | Choix du langage]]
