@@ -10,11 +10,11 @@
     * Modes de jeu
       * IA vs IA
       * IA + Joueur
+  * **API**
+    * ...
   * **Intelligence Artificielle**
     * Langage de Script
     * [[Langage Graphique]]
-  * **API**
-    * ...
   * **Divers**
     * [[Choix du langage | Choix du langage]]
     * [[Ressources | Ressources ]]
