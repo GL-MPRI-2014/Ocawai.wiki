@@ -22,9 +22,9 @@ Voici les principaux aspects du projet :
 	
 4. Gestion des IA
 	Le gros point du jeu est bien entendu les IAs et le langage de script. Il y a deux possibilités sur ce point :
-* *	Soit on fait un langage de script très haut niveau et non Turing-Complet, avec des tests et des procédures haut niveau. 
-* * 	 Un tel langage permet de réaliser une IA très facilement en quelques minutes, mais cette IA ne sera que pas ou peu capable de mémoriser et d'anticiper. En gros, elle joue en temps réel et c'est tout. Je vous laisse imaginer la galère en cas de brouillard de guerre. Une solution est le mode temps-réel (voir suggestions plus loin).
-* *  	Soit la langage est beaucoup plus puissant et nous permet notamment de gérer des tableaux/entiers/etc... Dans ce cas, on peut mémoriser les résultats de certaines fonctions et anticiper ou adapter plus facilement le comportement de l'IA selon la situation. Cependant, elle serait beaucoup plus longue à coder...
+	* Soit on fait un langage de script très haut niveau et non Turing-Complet, avec des tests et des procédures haut niveau. 
+	* Un tel langage permet de réaliser une IA très facilement en quelques minutes, mais cette IA ne sera que pas ou peu capable de mémoriser et d'anticiper. En gros, elle joue en temps réel et c'est tout. Je vous laisse imaginer la galère en cas de brouillard de guerre. Une solution est le mode temps-réel (voir suggestions plus loin).
+	* Soit la langage est beaucoup plus puissant et nous permet notamment de gérer des tableaux/entiers/etc... Dans ce cas, on peut mémoriser les résultats de certaines fonctions et anticiper ou adapter plus facilement le comportement de l'IA selon la situation. Cependant, elle serait beaucoup plus longue à coder...
 	
 5. Entités
 	Tout ce qui apparaît sur la carte est une entité. Les ressources, les bâtiments, les unités, les terrains sont des entités. C'est probablement la plus grosse partie du moteur du jeu. Il faut gérer les déplacements à portée variable selon l'unité et le terrain (un tank ne roule pas en montagne...). Chaque unité a des avantages et des inconvénients pour équilibrer (non, on ne crée pas un méga-tank à portée infinie capable de one-shot n'importe quelle unité). Il faut aussi gérer les différents bâtiments : pour aller vraiment loin, il faut pouvoir en construire, certains doivent produire certains types d'unités, d'autres doivent récolter une ressource, etc...
@@ -40,14 +40,14 @@ Voici les principaux aspects du projet :
 	
 Voilà, trève de trolls, je crois que j'ai fini. Je vais maintenant balancer quelques idées en vrac qu'il faudra surement trier.
 
-*Possibilité d'observer la partie en temps x2,x4,...
-*Ajout de spectateurs (qui ne voient pas le brouillard de guerre)
-*Différents modes de jeu :
-	**jeu normal (2 à 4 IA)
-	**jeu temps-réel : possibilité de modifier son IA en temps réel (par exemple, le jeu recharge les IA toutes les 5min, et on est libre de modifier le code). A noter que ceci corrigerait en partie le problème d'un langage de script "trop simple", et que les joueurs participeraient activement à la baston.
-	**tournoi (8,16,32 IA)
-*Possibilité pour chaque client de choisir si il veut jouer ou faire jouer son IA (mais ça implique de coder une interface utilisateur)
-*Gestion de plusieurs ressources, plusieurs types de bâtiments (j'en ai déjà un peu parlé), possibilité de capturer/détruire les bâtiments adverses/neutres, etc... D'ailleurs, j'avais dans l'idée que la condition de victoire serait de détruire le QG adverse.
+* Possibilité d'observer la partie en temps x2,x4,...
+* Ajout de spectateurs (qui ne voient pas le brouillard de guerre)
+* Différents modes de jeu :
+	* jeu normal (2 à 4 IA)
+	* jeu temps-réel : possibilité de modifier son IA en temps réel (par exemple, le jeu recharge les IA toutes les 5min, et on est libre de modifier le code). A noter que ceci corrigerait en partie le problème d'un langage de script "trop simple", et que les joueurs participeraient activement à la baston.
+	* tournoi (8,16,32 IA)
+* Possibilité pour chaque client de choisir si il veut jouer ou faire jouer son IA (mais ça implique de coder une interface utilisateur)
+* Gestion de plusieurs ressources, plusieurs types de bâtiments (j'en ai déjà un peu parlé), possibilité de capturer/détruire les bâtiments adverses/neutres, etc... D'ailleurs, j'avais dans l'idée que la condition de victoire serait de détruire le QG adverse.
 
  
 TL;DR : Goto(1)
@@ -55,9 +55,7 @@ TL;DR : Goto(1)
 
 - Moteur     		~ 4 personnes
 	
-- Affichage 	    |
-	    	    ||} ~ 3 ou 4 personnes
-- GUI	    	    |
+- Affichage + GUI       ~ 3 ou 4 personnes
 	
 - Client / Serveur      ~ 2 personnes
 	
@@ -65,7 +63,7 @@ TL;DR : Goto(1)
 	
 - Scripting / parsing   ~ 1 personne
 	
-- Audi 			~ 1 Théis
+- Audio 		~ 1 Théis
 	
 - Éditeur(s)		~ 2 personnes
 
@@ -81,23 +79,21 @@ Suggestion de David : upload des IAs sur le serveur, pas forcément pour l’ex�
 MAJ d’avant, on ne peut pas modifier une IA au cours d’une partie. 
 
 API entre client et serveur (ce qui semble raisonnable) :
-	->	   
-	   envoi d’une IA quand même
-	<-
-	   update de la carte
+	-> envoi d’une IA quand même
+	<- update de la carte
 
 Client :
 
- * Rendering
-* * Live
-* * Replay
+* Rendering
+    * Live
+    * Replay
  
 * UI
-* * Log in
-* * Vue de la map / Configuration
-* * Scripting ? Script ——— API —-—> Serveur
-* * Observation du jeu
-* * Interface hors-temps (replay)
+    * Log in
+    * Vue de la map / Configuration
+    * Scripting ? Script ——— API —-—> Serveur
+    * Observation du jeu
+    * Interface hors-temps (replay)
 	
 	
 
