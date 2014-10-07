@@ -39,3 +39,4 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 |Scala | Ocaml |
 | ----- | -----|
 | François | |
+| Pierre-Léo | Pierre-Léo |
