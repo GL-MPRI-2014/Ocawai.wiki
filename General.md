@@ -32,7 +32,7 @@ Voici les principaux aspects du projet :
 6. L'audio
 	Cette partie n'a pas vraiment besoin d'être expliquée, cependant, pour que ça reste un projet de GL, le mieux serait quand même de générer les musiques/sons de manière au moins partiellement procédurale. (Et éviter de le faire sur le serveur...)
 	
-7.La modularité !! (parce qu'il fallait en parler) 
+7. La modularité !! (parce qu'il fallait en parler) 
 	Ce n'est pas vraiment une partie, mais plutôt quelque chose qui se rapporte à tout le reste. L'idéal serait d'avoir un système suffisamment modulaire pour pouvoir ajouter aisément une unité/un bâtiment/une ressource (idéalement à partir d'un XML). Comme ça, on pourrait tester le jeu façon prologin avec une unité et un bâtiment (tourelle) et éventuellement en ajouter plus. En gros, il y aurait une partie dédiée au parsing du XML (CDuce FTW).
 	
 8. Les fleurs et les rivières
@@ -89,15 +89,15 @@ API entre client et serveur (ce qui semble raisonnable) :
 Client :
 
  |——>	Rendering
- | 		 Live
- |		 Replay
+ |               Live
+ |               Replay
  |	
  |——>	UI
- 	  Log in
-	  Vue de la map / Configuration
-	  Scripting ? Script ——— API —-—> Serveur
-	  Observation du jeu
-  	  Interface hors-temps (replay)
+          Log in
+          Vue de la map / Configuration
+          Scripting ? Script ——— API —-—> Serveur
+          Observation du jeu
+          Interface hors-temps (replay)
 	
 	
 
