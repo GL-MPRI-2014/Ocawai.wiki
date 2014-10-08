@@ -20,6 +20,7 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 * Moins facile de produire du code pour Android (?)
 * Syntaxe pour l'objet moins agréable
 * Outils externes plus difficiles à mettre en place
+* Pas d'exécution réellement parallèle, surtout ennuyeux pour le serveur
 
 ## Scala
 ### Avantages
