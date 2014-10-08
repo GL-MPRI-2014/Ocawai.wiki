@@ -13,7 +13,7 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 * Sans doute plus facile à maîtriser — dans les grandes lignes — que Scala.
 * Système d'interfaces puissant, notamment pour les types abstraits. Ajoute une couche de sécurité.
 * Le typage évite de nombreux bugs. L'inférence de types est totale (en contrepartie, on ne peut pas surcharger les fonctions).
-* Possibilité d'utiliser les modules (pour plus de modularité) ou les classes selon les gouts, voire les deux à la fois.
+* Possibilité d'utiliser les modules et les foncteurs (pour plus de modularité) ou les classes selon les gouts, voire les deux à la fois.
 * Les (G)ADTs, puissants et généralement plus rapides que des case classes.
 
 ### Désavantages
