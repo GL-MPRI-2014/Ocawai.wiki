@@ -1,3 +1,5 @@
+# OCAML WINS
+
 Nous devons choisir un ou plusieurs langages afin de réaliser ce projet. Le choix se restreint principalement à deux langages à savoir **Ocaml** et **Scala**.
 
 Le but de cette page est de résumer dans un premier temps les avantages et les désavantages de chaque langage et d'indiquer les préférences de chacun.
