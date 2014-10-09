@@ -8,7 +8,7 @@ sys.build (?) -> François
      * common/
 
 Interface des gens serveur pour les clients : 
-* World / Pile
+* World / Tile
 * Unit
 * Action(s, souhaitées et réelles ?)
 * Player (Général ?)
