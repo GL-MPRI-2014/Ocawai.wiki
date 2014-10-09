@@ -27,4 +27,4 @@ Premier jet d'architecture :
 * L'IA (via son CI) va nous envoyer une suite de case pour son déplacement. Le serveur "compute" son déplacement et renvoie la vraie action : si blocage (traverse une unité cachée), l'unité va s'arrêter juste devant et fin de l'action. Le log contiendra les vrais mouvements.
 * Champs de vision pas mis à jour dynamiquement pendant un déplacement
 * Méthode dans la classe joueur (CI) pour lui demander sa (ou ses) prochaine(s) action(s). Envoie les informations de terrain / unités _relevant_ et renvoie l'action désirée (<> réelle). Réponse spéciale fin du tour.
-* Méthode de confirmation de l'action qui renvoie au joueur la "vraie" action.
+* Méthode de confirmation de l'action qui renvoie au joueur la "vraie" action au client qui va mettre à jour sa carte.
