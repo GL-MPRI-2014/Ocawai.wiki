@@ -20,3 +20,4 @@ Welcome to the GL_MPRI_2014 wiki!
   * **Divers**
     * [[Choix du langage | Choix du langage]]
     * [[Ressources | Ressources ]]
+    * [[ Installer ocsfml | Installer ocsfml ]]
