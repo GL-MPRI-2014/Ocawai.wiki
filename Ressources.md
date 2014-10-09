@@ -3,8 +3,8 @@ Une page qui donne quelques pointeurs vers des sites/documents intéressant pour
 
 # Github 
 
-* Un tutoriel interactif très bien fait : [tutoriel interactif](http://pcottle.github.io/learnGitBranching/)
-* Une référence visuelle pour git : [github](http://marklodato.github.io/visual-git-guide/index-fr.html)
+* Un [tutoriel interactif](http://pcottle.github.io/learnGitBranching/) très bien fait.
+* Une [référence visuelle](http://marklodato.github.io/visual-git-guide/index-fr.html) pour git.
 
 ###Gitflow
 
