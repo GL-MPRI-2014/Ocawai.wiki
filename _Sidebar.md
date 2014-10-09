@@ -18,3 +18,4 @@
   * **Divers**
     * [[Choix du langage | Choix du langage]]
     * [[Ressources | Ressources ]]
+    * [[ Installer ocsfml | Installer ocsfml ]]
