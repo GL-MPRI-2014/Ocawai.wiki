@@ -1,4 +1,4 @@
-Une page qui donne quelques pointeurs vers des sites/documents intéressant pour diverses tehnologies.
+Une page qui donne quelques pointeurs vers des sites/documents intéressants pour diverses technologies.
 
 
 # Github 
