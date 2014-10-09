@@ -48,4 +48,4 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 | Pierre-Léo | Pierre-Léo |
 | | Victor |
 | | Olivier |
-| Maxime | Maxime |
+| Maxime | |
