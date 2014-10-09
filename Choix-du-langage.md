@@ -52,6 +52,6 @@ Le but de cette page est de résumer dans un premier temps les avantages et les 
 | | Louis |
 | | Victor |
 | | Olivier |
-| --- | --- |
+| ----- | -----|
 | | David |
-| --- | --- |
+| ----- | -----|
