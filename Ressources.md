@@ -10,3 +10,10 @@ Une page qui donne quelques pointeurs vers des sites/documents intéressants pou
 
 Gitflow est un *modèle* pour la création de branches sous git.
 * [Flow-cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
+
+
+# Ocaml
+
+Quelques ressources Ocaml
+
+* **Pratical Ocaml** qui parle des objets et donne un exemple de serveur (se trouve sur bookzz)
