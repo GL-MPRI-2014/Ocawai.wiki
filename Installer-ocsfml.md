@@ -19,5 +19,7 @@ Attention, les erreurs sont cryptiques, mais ocsfml requiert boost, cmake, et bi
 * Sur arch, on peut installer tout ça simplement via `sudo pacman -Sy boost sfml cmake` .
 * Sur Debian/Ubuntu : `sudo apt-get install libboost-all-dev cmake libsfml-dev`
 
+Note (Victor) : Vérifiez que aptitude installe bien la sfml 2.X. Chez moi (Debian Wheezy), il n'y a pas de packages pour la 2.X, j'ai donc compilé la 2.1 à partir des sources. C'est rapide et bien expliqué même si vous n'avez jamais utilisé CMake. Attention à bien compiler en dynamique et non statique, Ocsfml n'aime pas le linkage statique sous Linux.
+
 # Sans OPAM
 Il faut compiler ocsfml soi-même. A venir.
