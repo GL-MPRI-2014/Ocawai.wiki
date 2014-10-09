@@ -4,7 +4,7 @@ sys.build (?) -> François
 
 * src/
      * engine/
-     * interfacer/
+     * interface/
      * common/
 
 Interface des gens serveur pour les clients : 
