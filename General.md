@@ -97,20 +97,24 @@ Client :
 	
 	
 
-Serveur : 
+* Serveur : 
 
-	Génération de la carte
+	* Génération de la carte
 
-	Moteur du jeu
-		Logique du jeu
-		Maintien de l’environnement (et envois aux joueurs)
+	* Moteur du jeu
+		* Logique du jeu
+		* Maintien de l’environnement (et envois aux joueurs) (désolé, là ça déconne un peu niveau affichage)
+                         * Interfaces communications A/B (API (.mli) (travailler sans code réseau dans un premier temps, juste une interface))
+                         * Interfaces clients qui interagissent (A) avec les joueurs et avec les IAs
+                                 * Coup "direct" d'un joueur : recoder par l'envoi d'une IA (quasi-)triviale ?
+                         * Interface spectateurs qui interagit (B) avec .. les spectateurs (A faire plus tard)
 
-	Gestion des IAs
+	* Gestion des IAs
 
-	Logging (maintien d’un lot) (à transmettre aux spectateurs et joueurs à la fin de la partie)
+	* Logging (maintien d’un lot) (à transmettre aux spectateurs et joueurs à la fin de la partie)
 
-	Serveur (« logique », dans le serveur physique)
-	IAs des joueurs (qui interagissent avec le serveur logique et les clients humains)
-		On a deux types d’API, Action et mod(ification)-IA. mod-IA c’est entre les clients humains
-		et le serveur logique, Action entre IA et moteur
+	* Serveur (« logique », dans le serveur physique)
+	* IAs des joueurs (qui interagissent avec le serveur logique et les clients humains)
+		* On a deux types d’API, Action et mod(ification)-IA. mod-IA c’est entre les clients humains
+		* et le serveur logique, Action entre IA et moteur
 	
