@@ -7,7 +7,7 @@ Welcome to the GL_MPRI_2014 wiki!
     * [[Client Graphique|Interactions#client-graphique]]
   * **Règles du jeu**
     * [[Principe Général|General]]
-      * Item1
+      * [[Moteur logique|Groupe-logique#groupe-des-gens-qui-aiment-la-logique-du-jeu]]
       * Item2
     * Modes de jeu
       * IA vs IA
