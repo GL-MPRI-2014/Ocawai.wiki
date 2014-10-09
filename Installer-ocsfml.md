@@ -7,7 +7,7 @@ Opam est un gestionnaire de paquet spécifique à l'environnement OCaml. Pour in
 
 Attention, les erreurs sont cryptiques, mais ocsfml requiert boost, cmake, et bien entendu .... SFML ! 
 * Sur arch, on peut installer tout ça simplement via `sudo pacman -Sy boost sfml cmake`
-* Sur Debian/Ubuntu : ? cf Théis
+* Sur Debian/Ubuntu : `sudo apt-get install libboost-all-dev cmake libsfml-dev`
 
 # Sans OPAM
 Il faut compiler ocsfml soi-même. A venir.
