@@ -1,0 +1,13 @@
+Cette page décrit comment installer le binding ocsfml pour faire fonctionner ensemble OCaml et la librairie graphique SFML.
+
+# Avec OPAM
+Opam est un gestionnaire de paquet spécifique à l'environnement OCaml. Pour installer ocsfml, rien de plus simple :
+
+`opam install ocsfml`
+
+Attention, les erreurs sont cryptiques, mais ocsfml requiert boost, cmake, et bien entendu .... SFML ! 
+* Sur arch, on peut installer tout ça simplement via `sudo pacman -Sy boost sfml cmake`
+* Sur Debian/Ubuntu : ? cf Théis
+
+# Sans OPAM
+Il faut compiler ocsfml soi-même. A venir.
