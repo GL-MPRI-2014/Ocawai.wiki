@@ -9,7 +9,7 @@ Pour installer OPAM, voir ici [https://opam.ocaml.org/doc/Quick_Install.html[en]
 
 N'oubliez pas après l'installation de lancer : 
 `opam init`
- `eval \`opam config env`
+ `eval ``opam config env`
 
 Ensuite, pour installer ocsfml, rien de plus simple :
 
