@@ -8,9 +8,12 @@ Pour installer OPAM, voir ici [https://opam.ocaml.org/doc/Quick_Install.html[en]
 **Attention :** Avec Archlinux, il peut y avoir une erreur en installant le paquet *opam* lors de la compilation d'une dépendance. Il faut donc installer le paquet *opam-git*.
 
 N'oubliez pas après l'installation de lancer : 
+
 `opam init`
 
 ``eval `opam config env` ``
+
+En particulier, pour conserver cette configuration, il faut rajouter cette dernière commande dans votre fichier de configuration comme *.bashrc*
 
 Ensuite, pour installer ocsfml, rien de plus simple :
 
