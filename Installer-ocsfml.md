@@ -28,3 +28,25 @@ Note (Victor) : Vérifiez que aptitude installe bien la sfml 2.X. Chez moi (Debi
 
 # Sans OPAM
 Il faut compiler ocsfml soi-même. A venir.
+
+
+***
+
+## Installer OPAM pour OS X
+
+Je vous conseille de passer par **homebrew** pour gérer vos paquets sur OS X.
+http://brew.sh/ explique comment l'installer (rubrique **Install Homebrew**).
+
+Ensuite, il **suffit** de lancer la commande
+```bash
+brew install opam
+```
+
+Cependant, il se peut que vous ne puissiez pas installer correctement `aspcud` comme dépendance.
+Dans ce cas, placez le dossier http://www.mediafire.com/download/4bj9d41yuvv196q/aspcud.zip
+dans `/usr/local/Cellar/`. Il vous suffit ensuite de faire :
+```bash
+brew link aspcud
+```
+
+Vous pouvez alors relancer la commande d'installation d'opam.
