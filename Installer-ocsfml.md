@@ -37,7 +37,7 @@ Il faut compiler ocsfml soi-même. A venir.
 Je vous conseille de passer par **homebrew** pour gérer vos paquets sur OS X.
 http://brew.sh/ explique comment l'installer (rubrique **Install Homebrew**).
 
-Ensuite, il **suffit** de lancer la commande
+Ensuite, il *suffit* de lancer la commande
 ```bash
 brew install opam
 ```
