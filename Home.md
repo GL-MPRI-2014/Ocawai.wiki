@@ -8,7 +8,7 @@ Welcome to the GL_MPRI_2014 wiki!
   * **Règles du jeu**
     * [[Principe Général|General]]
       * [[Moteur logique|Groupe-logique#groupe-des-gens-qui-aiment-la-logique-du-jeu]]
-      * Item2
+      * [[Déroulement d'une partie]]
     * Modes de jeu
       * IA vs IA
       * IA + Joueur
