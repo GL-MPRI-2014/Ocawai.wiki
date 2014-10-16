@@ -1,14 +1,31 @@
 # Groupe des gens qui aiment la logique (du jeu)
 
-Membres du 9 Octobre :
-* Paul
-* Olivier -> (IA et script, autre chose avant)
-* Mathieu -> Logique de jeu (à définir)
-* Maxime
-* Amir 
-* Nicolas
-* Damien -> Génération de carte
-* Pierre-Léo
+Sous-groupes pour la première itération : 
+* Création carte
+   * Terrain
+   * Armées (dans ce sens)
+* Implémenter les .mli Player, Unit, Building, Map et Tile. 
+* "Logique des actions" (pouvoir se déplacer ou non par exemple) 
+* La grosse boucle actions demandées / vraies
+
+
+Membres du 16 Octobre :
+* Grosse boucle
+   * Charlie
+
+* Logique de jeu (déplacements & Cie)
+   * Paul
+   * Mathieu
+   * Louis
+   * Amir
+
+* Implémenter Player, Unit et Building
+   * Maxime
+   * Pierre-Léo
+
+* Génération de carte + implémentation Map et Tile
+   * Damien (plutôt terrain)
+   * Olivier (plutôt armée ?)
 
 
 Règles du jeu : 
