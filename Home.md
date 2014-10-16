@@ -13,7 +13,7 @@ Welcome to the GL_MPRI_2014 wiki!
       * IA vs IA
       * IA + Joueur
   * **API**
-    * ...
+    * [[Reseau|Reseau]]
   * **Intelligence Artificielle**
     * [[Langage de Script]]
     * [[Langage Graphique]]
