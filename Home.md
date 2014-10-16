@@ -14,7 +14,7 @@ Welcome to the GL_MPRI_2014 wiki!
       * IA + Joueur
   * [[Reseau|Reseau]]
   * **API**
-    * ...
+    * [[Communications|Communications]]
   * **Intelligence Artificielle**
     * [[Langage de Script]]
     * [[Langage Graphique]]
