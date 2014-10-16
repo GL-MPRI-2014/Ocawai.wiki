@@ -11,7 +11,7 @@
       * IA vs IA
       * IA + Joueur
   * **API**
-    * ...
+    * [[Communications|Communications]]
   * **Intelligence Artificielle**
     * [[Langage de Script]]
     * [[Langage Graphique]]
