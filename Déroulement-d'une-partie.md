@@ -7,7 +7,7 @@ puis on lance une boucle de jeu jusqu'à atteindre une condition de victoire
 
 * Création des Joueurs
 * Création du Terrain
-* Création des Armées (instantiation des Unit.t initiaux)
+* Création des Armées (instantiation des `Unit.t` initiaux)
 * Création de la condition de victoire (permet de définir différentes règles du jeu)
 * Choix de l'ordre des joueurs
 * Lancement de la boucle principale, sous la forme : 
