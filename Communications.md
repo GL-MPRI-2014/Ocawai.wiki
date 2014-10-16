@@ -2,6 +2,11 @@
 
 Dans un premier temps, test bidon qui ne fera que faire passer les commandes (et qui sera éventuellement dans un des autres fichiers (moteur ?))
 
+## Warning, le dessin passe pas du tout en mode lecture. Passez en _edit_ pour bien le voir. 
+
+***
+
+
    Player  |  Serveur  |   Moteur
 
    get_parameters :
