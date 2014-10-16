@@ -1,0 +1,4 @@
+# Protocole de génération de la musique
+
+* Côté client, permet de réagir au déroulement de la partie
+* Génération à partir de briques de base.
