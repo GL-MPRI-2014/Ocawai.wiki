@@ -15,6 +15,9 @@
   * **Intelligence Artificielle**
     * [[Langage de Script]]
     * [[Langage Graphique]]
+  * **Génération procédurale**
+    * [[Génération de carte]]
+    * [[Génération de musique]]
   * **Divers**
     * [[Tickets|Tickets]]
     * [[Choix du langage (outdated) | Choix du langage]]
