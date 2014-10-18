@@ -4,27 +4,18 @@ Dans un premier temps, test bidon qui ne fera que faire passer les commandes (et
 
 ## Warning, le dessin passe pas du tout en mode lecture. Passez en _edit_ pour bien le voir. 
 
-***
+Player <-------> Serveur <-------> Moteur
 
+* get_parameters : <br \>
+<------------- appel <------------- <br \>
+-------------> retour ------------> <br \>
 
-   Player  |  Serveur  |   Moteur
+* get_next_action : <br \>
+<------------- appel <------------- <br \>
+-------------> retour ------------> <br \>
 
-   get_parameters :
-               appel
-   <------------- <-------------
-               retour
-   -------------> ------------->
+* send_vraie_action : <br \>
+<------------- appel <------------- <br \>
 
-   get_next_action :
-               appel
-   <------------- <-------------
-               retour
-   -------------> ------------->
-
-   send_vraie_action :
-         appel sans retour
-   <------------- <-------------
-
-   send_log :
-         appel sans retour
-   <------------- <-------------
+* send_log : <br \>
+<------------- appel <------------- <br \>
