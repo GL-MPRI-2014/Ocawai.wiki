@@ -7,6 +7,9 @@ Sous-groupes pour la première itération :
 * Implémenter les .mli Player, Unit, Building, Map et Tile. 
 * "Logique des actions" (pouvoir se déplacer ou non par exemple) 
 * La grosse boucle actions demandées / vraies
+* Nouveaux trucs du 23/10
+   * Construction abstraite joueur qui pourra être instanciée comme joueur GUI, joueur IA, joueur réseau, lui-même branché à l'interface réseau etc ...
+
 
 
 Membres du 16 Octobre :
@@ -18,6 +21,7 @@ Membres du 16 Octobre :
    * Mathieu
    * Louis
    * Amir
+
 
 * Implémenter Player, Unit et Building
    * Maxime
