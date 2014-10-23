@@ -3,6 +3,7 @@ Welcome to the GL_MPRI_2014 wiki!
 # Table des Matières
 
   * **[[Interactions]]**
+    * [[Déroulement d'une partie|Déroulement d'une partie]]
     * [[Client Terminal|Interactions#client-terminal]]
     * [[Client Graphique|Interactions#client-graphique]]
   * **Règles du jeu**
