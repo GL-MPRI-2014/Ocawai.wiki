@@ -6,5 +6,4 @@
 ## Notes : 
 
  Outils envisageables : 
- * [OCaml-dssi](https://github.com/savonet/ocaml-dssi)
-
+ * [OCaml-dssi](https://github.com/savonet/ocaml-dssi) quick reminder to explain later on : "mkdir include ; cd incude ; ln -s ../lib/ocaml/caml"
