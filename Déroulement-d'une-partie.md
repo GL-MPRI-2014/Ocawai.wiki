@@ -12,8 +12,10 @@ puis on lance une boucle de jeu jusqu'à atteindre une condition de victoire
 * Choix de l'ordre des joueurs
 * Lancement de la boucle principale, sous la forme : 
 
-    ```while ( !(win_condition () ) ) do
+    ```
+    while ( !(win_condition () ) ) do
         get_player ();
         (* Player plays his turn *)
         done;
-    send_terminate_log ()```
+    send_terminate_log ()
+    ```
