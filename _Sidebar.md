@@ -23,3 +23,4 @@
     * [[Choix du langage (outdated) | Choix du langage]]
     * [[Ressources | Ressources ]]
     * [[ Installer ocsfml | Installer ocsfml ]]
+  * **[[Compte rendu mi-parcours]]**
