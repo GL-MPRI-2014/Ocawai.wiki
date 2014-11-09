@@ -7,8 +7,7 @@ L'initialisation des connexions est exactement la création d'une liste de perso
 
 ##2. Scrutation
 + Sachez tout d'abord que ce ne pas parce que l'on veux écrire (respectivement lire) que le descripteur de fichier (socket) est prêt à écrire (respectivement lire). En l'occurrence, s'il ne l'est pas, en générale, l'appel block le programme. Le principe de la scrutation est précisément d'éviter le blocage des fonctions d'écriture (comme `write`) et de lecture (comme `read`). Pour ce faire, une boucle va véritablement scruter les descripteurs de fichiers pour savoir qui est effectivement disponible (en écriture et ou en lecture et ou en exception). <br \>
-+ Ce principe est très utiliser pour concevoir la base de serveur performant. Pour les intéressés, je vous conseil de jeter un coup d'œil sur la partie 4 de ce cours très visuel. <br \>
-http://www.auresoft.com/reseaumarseille/Cours/cours6.pdf
++ Ce principe est très utiliser pour concevoir la base de serveur performant. Pour les intéressés, je vous conseil de jeter un coup d'œil sur la partie 4 de ce cours très visuel. http://www.auresoft.com/reseaumarseille/Cours/cours6.pdf
 
 
 ##3. open_n_connexions
