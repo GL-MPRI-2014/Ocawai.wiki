@@ -12,7 +12,7 @@
       * IA + Joueur
   * **API**
     * [[Communications | Communications]]
-    * [Outil Réseau | Outil Réseaux]]
+    * [Outils Réseau | Outils Réseau]]
   * **Intelligence Artificielle**
     * [[Langage de Script]]
     * [[Langage Graphique]]
