@@ -23,7 +23,7 @@ Welcome to the GL_MPRI_2014 wiki!
     * [[Génération de musique]]
   * **Divers**
     * [[Tickets|Tickets]]
-    * [[Choix du langage (outdated) | Choix du langage]]
+    * [[Tests unitaires]]
     * [[Ressources | Ressources ]]
     * [[ Installer ocsfml | Installer ocsfml ]
   * **[[Compte rendu mi-parcours]]**
