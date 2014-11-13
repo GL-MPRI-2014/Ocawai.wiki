@@ -25,5 +25,5 @@ Welcome to the GL_MPRI_2014 wiki!
     * [[Tickets|Tickets]]
     * [[Tests unitaires]]
     * [[Ressources | Ressources ]]
-    * [[Installer ocsfml | Installer ocsfml ]
+    * [[Installer ocsfml | Installer ocsfml ]]
   * **[[Compte rendu mi-parcours]]**
