@@ -17,8 +17,8 @@ Pour des tests plus compliqués, la nomenclature reste à définir.
 
 Un test avec oUnit c'est une fonction qui prend en paramètre un argument et qui renvoie un unit (généralement par une fonction du type `assert_<something` :
 
-` let mon_test test_ctxt = 
-    (*DO WHAT YOU WANT*)
+` let mon_test test_ctxt = \
+    (*DO WHAT YOU WANT*) \
     assert_equel 0 <something>
 `
 
