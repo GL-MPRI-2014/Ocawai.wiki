@@ -30,10 +30,10 @@ A ce stade, on peut donc créer plein de fonctions qui font des tests unitaires.
 
 Donc la création d'une suite de tests ressemblera à ça : 
 
-let ma_suite = "nom de la suite" >::: 
-[ "test1">:: fonction_test1;
-  "test2">:: fonction_test2;
-  ... ]
+    let ma_suite = "nom de la suite" >::: 
+    [ "test1">:: fonction_test1;
+      "test2">:: fonction_test2;
+      ... ]
 
 Avec *fonction_test1*, *fonction_test2* les fonctions de tests décrites juste avant.
 
