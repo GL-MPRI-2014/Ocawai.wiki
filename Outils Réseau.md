@@ -1,5 +1,5 @@
 # Initialisation des connexions
-L'initialisation des connexions est exactement la création d'une liste de personne connecté au jeu. On peut imaginer que l'on commence par appeler la fonction _open_n_connections_ qui va lister les n joueurs en ligne puis que l'on appel la fonction _open_connections_timeout_ qui va lister un nombre quelconque de spectateurs du jeu. Il faut avoir à l'esprit qu'il n'y a plus vraiment de _serveur_ de jeu car une fois l'initialisation faite, ce dernier est détruit ! Toutefois, un _serveur_ parallèle va être lancer afin de récupérer les clients qui aurait perdu leurs connexion. Idée est simple, le client à une clé, qu'il envois au serveur de récupération et le serveur s'occupe d'échanger ça socket.
+L'initialisation des connexions est exactement la création d'une liste de personne connecté au jeu. On peut imaginer que l'on commence par appeler la fonction _open_n_connections_ qui va lister les n joueurs en ligne puis que l'on appel la fonction _open_connections_timeout_ qui va lister un nombre quelconque de spectateurs du jeu. Il faut avoir à l'esprit qu'il n'y a plus vraiment de serveur de jeu car une fois l'initialisation faite, ce dernier est détruit ! Toutefois, un serveur parallèle va être lancer afin de récupérer les clients qui aurait perdu leurs connexion. L'idée est très simple, le client à une clé qu'il envois au _server_recovery_ et celui-ci s'occupe d'échanger la socket du client.
 
 ##1. Ecoute
 + Pour établir une connexion entre deux machines, il est nécessaire qu'une unique d'entre elle se prépare à recevoir la seconde. Celle-ci est souvent appeler par abus de langage _serveur_ et l'autre _client_. La préparation que doit réaliser le _serveur_ consiste notamment à la création d'une socket d'écoute. Lors de la connexion d'un _client_, la fonction `accept` appeler sur la socket d'écoute va créer une nouvelle socket au _serveur_ : Celle qui sera effectivement utilisé pour la communication.
@@ -23,12 +23,20 @@ L'initialisation des connexions est exactement la création d'une liste de perso
 + Tant que l'on n'a pas reçu SIGALRM faire <br \>
   + un appel à la fonction `accept` qui va attendre le prochain _client_
 
-##5. open_connections_timeout
 
-# Serveur de récupération des connexions
+##5. open_connections_timeout
++ Préalablement, on calcul l'heure à laquelle la recherche de client doit cesser <br \>
++ On lance une scrutation sur le temps restant <br \>
++ si un client se connect la scrutation est stopé <br \>
++ on la relance donc sur le nouveau temps restant
+
+
+# Server Recovery
+Le _server_recovery_, a présent, n'est qu'un serveur qui reçois une chaine de caractère d'un client, vérifie si elle corresponds à une clé, affiche _accept_ ou _reject_ et tue le client dans tout les cas.
+
 
 # Client
-+ Pour le moment, le client ne fait que de ce connecter au _serveur_ puis ce déconnecte aussitôt.
+Pour le moment, le client ne fait que de ce connecter au _serveur_ puis ce déconnecte aussitôt.
 
 
 #Lien Réseaux & Communications
