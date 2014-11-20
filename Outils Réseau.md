@@ -14,21 +14,21 @@ L'initialisation des connexions est exactement la création d'une liste de perso
 + si la liste de socket a la taille souhaitée alors <br \>
   + on retourne la liste <br \>
 + sinon <br \>
-  + on appel la fonction `accept` qui va attendre le prochain _client_ <br \>
+  + on appel la fonction `accept` qui va attendre le prochain client <br \>
   + puis on lance la récursion
 
 
 ##4. open_connections_alarm
-+ Préalablement, on s'envois un signal SIGALRM au temps souhaité <br \>
-+ Tant que l'on n'a pas reçu SIGALRM faire <br \>
-  + un appel à la fonction `accept` qui va attendre le prochain _client_
++ Préalablement, on s'envois un signal `SIGALRM` au temps souhaité <br \>
++ Tant que l'on n'a pas reçu `SIGALRM` faire <br \>
+  + un appel à la fonction `accept` qui va attendre le prochain client
 
 
 ##5. open_connections_timeout
-+ Préalablement, on calcul l'heure à laquelle la recherche de client doit cesser <br \>
-+ On lance une scrutation sur le temps restant <br \>
-+ si un client se connect la scrutation est stopé <br \>
-+ on la relance donc sur le nouveau temps restant
++ On calcul l'heure à laquelle la recherche de client doit cesser avec le fonction `time` <br \>
++ On lance une scrutation sur le temps restant avec `select` <br \>
++ si un client se connecte alors la scrutation est stopée <br \>
++ on doit donc la relancer sur le nouveau temps restant
 
 
 # Server Recovery
@@ -36,7 +36,7 @@ Le _server_recovery_, a présent, n'est qu'un serveur qui reçois une chaine de 
 
 
 # Client
-Pour le moment, le client ne fait que de ce connecter au _serveur_ puis ce déconnecte aussitôt.
+Pour le moment, le client ne fait que de ce connecter au serveur puis ce déconnecte aussitôt.
 
 
 #Lien Réseaux & Communications
