@@ -19,7 +19,7 @@ Un test avec oUnit c'est une fonction qui prend en paramètre un argument et qui
 
     let mon_test test_ctxt = 
         (*DO WHAT YOU WANT*) 
-        assert_equel 0 <something>
+        assert_equal 0 <something>
 
 
 Principalement on utilise `assert_equal` mais il existe `assert_true` qui prend un argument et qui teste à vrai. Et il y a aussi `assert_string` qui teste la chaîne vide. Si vous voulez renvoyez une erreur directement, il faudrait utiliser `assert_failure`.
