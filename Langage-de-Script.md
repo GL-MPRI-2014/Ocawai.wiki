@@ -3,6 +3,24 @@ Il communiqueras avec le programma à l'aide de l'API.
 Le but est d'avoir une syntaxe adaptée au jeu.
 
 # API
+* Variables exposées
+
+  * self : player
+
+    `self` contient le joueur exécutant le script
+
+  * players : player list
+
+    `players` contient la liste des joueurs
+
+  * map : map
+
+    `map` contient la carte actuelle
+
+  * selected_unit : soldier
+
+    `selected_unit` n'est exposée que dans les points d'entrée attack et move. Elle contient l'unité sélectionnée.
+
 * Fonctions d'affichage 
 
   * print_string : string -> unit
@@ -92,3 +110,11 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * army_of : player -> soldier list
   
     `army_of p` renvoie la liste des unités du joueur `p`
+
+  * end_turn : unit -> 'a
+
+    `end_turn ()` termine instantanément le tour 
+
+  * do_nothing : unit -> 'a
+
+    `do_nothing ()` termine le tour de l'unité actuelle (termine le tour du joueur si appelée en dehors de attack/move)
