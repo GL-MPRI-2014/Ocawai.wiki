@@ -117,4 +117,4 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
   * do_nothing : unit -> 'a
 
-    `do_nothing ()` termine le tour de l'unité actuelle (termine le tour du joueur si appelée en dehors de attack/move)
+    `do_nothing ()` termine le tour de l'unité actuelle (ne doit être appelée que dans attack/move)
