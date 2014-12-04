@@ -57,6 +57,14 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   
     `list_length l` renvoie la taille de la liste `l`
 
+  * list_map : ('a -> 'b) -> 'a list -> 'b list
+
+    `list_map f l` renvoie la liste `f(l)`
+
+  * list_iter : ('a -> unit) -> 'a list -> unit
+
+    `list_iter f l` itère `f` sur `l`
+
 * Fontions sur les paires 
 
   * fst : 'a * 'b -> 'a
