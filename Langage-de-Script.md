@@ -21,6 +21,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `selected_unit` n'est exposée que dans les points d'entrée attack et move. Elle contient l'unité sélectionnée.
 
+  * selected_pos : (int * int)
+
+    `selected_pos` n'est exposée que dans les points d'entrée attack. Elle contient la position de l'unité attaquante.
+
 * Fonctions d'affichage 
 
   * print_string : string -> unit
@@ -103,6 +107,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   
     `unit_position s` renvoie la paire correspondant à la position de l'unité `s`
 
+  * unit_range : soldier -> int
+
+    `unit_range u` renvoie la portée de l'unité `u`
+
   * accessible_positions : soldier -> player -> player list -> map -> (int * int) list
   
     `accessible_positions s p pl m` renvoie la liste correspondant aux positions accessibles par l'unité `s`, appartenant au joueur `p`. 
@@ -118,6 +126,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * army_of : player -> soldier list
   
     `army_of p` renvoie la liste des unités du joueur `p`
+
+  * ennemies_in_range : (int * int) -> int -> player -> player list -> soldier list
+
+    `ennemies_in_range p r self pl` renvoie la liste des unités ennemies de `self` à portée `r` de la position `p`, parmi les joueurs `pl` 
 
   * end_turn : unit -> 'a
 
