@@ -69,6 +69,9 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `list_iter f l` itère `f` sur `l`
 
+  * list_filter : ('a -> bool) -> 'a list -> 'a list
+    `list_filter p l` renvoie la liste des éléments de `l` qui vérifient le prédicat `p`
+
 * Fontions sur les paires 
 
   * fst : 'a * 'b -> 'a
