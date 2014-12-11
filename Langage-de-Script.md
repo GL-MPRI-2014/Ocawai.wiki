@@ -80,6 +80,11 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * list_concat : 'a list -> 'a list -> 'a list
 
     `list_concat l l'` renvoie la liste formée de l puis de l'
+
+  * list_flatten : 'a list list -> 'a list
+
+    `list_flatten l` concatène les listes de l et renvoie le résultat
+
 * Fontions sur les paires 
 
   * fst : 'a * 'b -> 'a
