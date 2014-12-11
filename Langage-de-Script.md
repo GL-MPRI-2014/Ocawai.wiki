@@ -73,6 +73,13 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `list_filter p l` renvoie la liste des éléments de `l` qui vérifient le prédicat `p`
 
+  * list_append : 'a -> 'a list -> 'a list
+
+    `list_append x l` renvoie la liste formée de x suivi de l
+
+  * list_concat : 'a list -> 'a list -> 'a list
+
+    `list_concat l l'` renvoie la liste formée de l puis de l'
 * Fontions sur les paires 
 
   * fst : 'a * 'b -> 'a
