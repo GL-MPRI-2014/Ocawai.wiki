@@ -127,25 +127,21 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `unit_range u` renvoie la portée de l'unité `u`
 
-  * accessible_positions : soldier -> player -> player list -> map -> (int * int) list
+  * accessible_positions : soldier -> (int * int) list
   
-    `accessible_positions s p pl m` renvoie la liste correspondant aux positions accessibles par l'unité `s`, appartenant au joueur `p`. 
-  `pl` est la liste des joueurs et `m` la carte actuelle.
-  Note : cette fonction changera probablement plus tard.
+    `accessible_positions s` renvoie la liste correspondant aux positions accessibles par l'unité `s`
 
-  * dijkstra_to : soldier -> map -> int * int -> (int * int) list
+  * dijkstra_to : soldier -> int * int -> (int * int) list
   
-    `dijkstra_to s m p` renvoie la liste correspondant au déplacement le plus court de l'unité `s` jusqu'en `p`.
-  `m` est la carte actuelle.
-  Note : cette fonction changera probablement plus tard.
+    `dijkstra_to s p` renvoie la liste correspondant au déplacement le plus court de l'unité `s` jusqu'en `p`
 
   * army_of : player -> soldier list
   
     `army_of p` renvoie la liste des unités du joueur `p`
 
-  * ennemies_in_range : (int * int) -> int -> player -> player list -> soldier list
+  * ennemies_in_range : (int * int) -> (int * int) -> soldier list
 
-    `ennemies_in_range p r self pl` renvoie la liste des unités ennemies de `self` à portée `r` de la position `p`, parmi les joueurs `pl` 
+    `ennemies_in_range p r` renvoie la liste des unités ennemies de `self` à portée `r` de la position `p`
 
   * end_turn : unit -> 'a
 
