@@ -141,7 +141,7 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
   * ennemies_in_range : (int * int) -> (int * int) -> soldier list
 
-    `ennemies_in_range p r` renvoie la liste des unités ennemies de `self` à portée `r` de la position `p`
+    `ennemies_in_range p r` renvoie la liste des unités ennemies à portée `r` de la position `p`
 
   * end_turn : unit -> 'a
 
