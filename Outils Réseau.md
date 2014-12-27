@@ -36,7 +36,7 @@ Le _server_recovery_, a présent, n'est qu'un serveur qui reçois une chaine de 
 
 
 # Client
-Pour le moment, le client ne fait que de ce connecter au serveur puis ce déconnecte aussitôt.
+Le client ne fait que de ce connecter au serveur.
 
 
 #Lien Réseaux & Communications
