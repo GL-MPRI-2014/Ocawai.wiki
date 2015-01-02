@@ -107,6 +107,22 @@ Le but est d'avoir une syntaxe adaptée au jeu.
     
     `prop2D k p` calcule la paire `k * p`
 
+* Map associative (actuellement implémenté sous forme de liste associative)
+
+  * On dénote par ('a, 'b) assoc le type considéré comme abstrait d'une map associative avec des clefs de type 'a et des valeurs de type 'b
+
+  * assoc_create : 'b -> ('a, 'b) assoc
+
+    `assoc_create default` créé une map avec la valeur `default` renvoyée en l'absence d'association
+
+  * assoc_get : ('a, 'b) assoc -> 'a -> 'b
+
+    `assoc_get m key` renvoit la valeur associée à la clef `key`, ou la valeur par défaut renseignée lors de la création s'il n'y a pas de valeur associée
+
+  * assoc_set : ('a, 'b) assoc -> 'a -> 'b -> unit
+
+    `assoc_set m key value` associe dans `m` la valeur `value` à la clef `key`; si une association existait, elle est remplacée
+
 * Fonctions diverses
 
   * rand : int -> int
