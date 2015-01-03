@@ -25,6 +25,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `selected_pos` n'est exposée que dans les points d'entrée attack. Elle contient la position de l'unité attaquante.
 
+  * selected_building : building
+
+    `selected_building` n'est exposée que dans les points d'entrée build. Elle contient le bâtiment sélectionné.
+
 * Fonctions d'affichage 
 
   * print_string : string -> unit
@@ -154,6 +158,34 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * army_of : player -> soldier list
   
     `army_of p` renvoie la liste des unités du joueur `p`
+
+  * buildings_of : player -> building list
+
+    `buildings_of p` renvoie la liste des bâtiments du joueur `p`
+
+  * unit_count : player -> string -> int
+    
+    `unit_count p s` renvoie le nombre d'unités de nom `s` appartenant au joueur `p`
+
+  * building_count : player -> string -> int
+
+    `building_count p s` renvoie le nombre de bâtiments de nom `s` appartenant au joueur `p`
+
+  * producible_units : building -> string list
+ 
+    `producible_units b` renvoie la liste des unités pouvant être produites par le bâtiment `b`
+
+  * funds_of : player -> int
+
+    `funds_of p` renvoie la quantité de ressources dont le joueur `p` dispose
+
+  * price_of : string -> int
+
+    `price_of u` renvoie le coût de l'unité `u`. Renvoie une exception si `u` ne représente pas une unité valide
+
+  * is_valid_unit : string -> bool
+  
+    `is_valid_unit s` renvoie `true` ssi `s` représente une unité valide
 
   * ennemies_in_range : (int * int) -> (int * int) -> soldier list
 
