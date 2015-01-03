@@ -115,13 +115,13 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
   * On dénote par ('a, 'b) assoc le type considéré comme abstrait d'une map associative avec des clefs de type 'a et des valeurs de type 'b
 
-  * assoc_create : 'b -> ('a, 'b) assoc
+  * assoc_create : unit -> ('a, 'b) assoc
 
-    `assoc_create default` créé une map avec la valeur `default` renvoyée en l'absence d'association
+    `assoc_create ()` créé une map vide
 
-  * assoc_get : ('a, 'b) assoc -> 'a -> 'b
+  * assoc_get : ('a, 'b) assoc -> ('b -> 'c) -> (unit -> 'c) -> 'a -> 'c
 
-    `assoc_get m key` renvoit la valeur associée à la clef `key`, ou la valeur par défaut renseignée lors de la création s'il n'y a pas de valeur associée
+    `assoc_get m bound unbound key` appelle bound sur la valeur associé à `key`, ou unbound sur unit s'il n'y a pas de valeur associée
 
   * assoc_set : ('a, 'b) assoc -> 'a -> 'b -> unit
 
