@@ -115,6 +115,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
     
     `prop2D k p` calcule la paire `k * p`
 
+  * dist2D : int *int -> int * int -> int
+    
+    `dist2D p1 p2` calcule la distance de manhattan entre p1 et p2
+
 * Map associative (actuellement implémenté sous forme de liste associative)
 
   * On dénote par ('a, 'b) assoc le type considéré comme abstrait d'une map associative avec des clefs de type 'a et des valeurs de type 'b
@@ -202,6 +206,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * ennemies_in_range : (int * int) -> (int * int) -> soldier list
 
     `ennemies_in_range p r` renvoie la liste des unités ennemies à portée `r` de la position `p`
+
+  * expected_damage : soldier -> soldier -> int
+
+    `expected_damage from to` calcule l'espérance du dommage infligé si `from` attaque `to`
 
   * end_turn : unit -> 'a
 
