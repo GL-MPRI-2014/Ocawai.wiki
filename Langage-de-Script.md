@@ -147,6 +147,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `unit_range u` renvoie la portée de l'unité `u`
 
+  * life_of : soldier -> int
+
+    `life_of u` renvoie la vie de l'unité `u`
+
   * accessible_positions : soldier -> (int * int) list
   
     `accessible_positions s` renvoie la liste correspondant aux positions accessibles par l'unité `s`
