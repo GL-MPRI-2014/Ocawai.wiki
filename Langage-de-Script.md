@@ -89,6 +89,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
 
     `list_flatten l` concatène les listes de l et renvoie le résultat
 
+  * list_sort : ('a -> 'a -> int) -> 'a list -> 'a list
+
+    Comme la fonction ocaml List.sort. Utilisable avec compare
+
 * Fontions sur les paires 
 
   * fst : 'a * 'b -> 'a
@@ -132,6 +136,10 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   * rand : int -> int
   
     `rand n` renvoie un entier aléatoire entre 0 (inclus) et n (exclus)
+
+  * compare : 'a -> 'a -> int
+
+    Comme la fonction ocaml compare
 
 * Fonctions de gameplay
 
