@@ -143,7 +143,7 @@ Le but est d'avoir une syntaxe adaptée au jeu.
   
     `unit_position s` renvoie la paire correspondant à la position de l'unité `s`
 
-  * unit_range : soldier -> int
+  * unit_range : soldier -> int * int
 
     `unit_range u` renvoie la portée de l'unité `u`
 
