@@ -119,7 +119,7 @@ Le but est d'avoir une syntaxe adaptée au jeu.
     
     `dist2D p1 p2` calcule la distance de manhattan entre p1 et p2
 
-* Map associative (actuellement implémenté sous forme de liste associative)
+* Map associative
 
   * On dénote par ('a, 'b) assoc le type considéré comme abstrait d'une map associative avec des clefs de type 'a et des valeurs de type 'b
 
